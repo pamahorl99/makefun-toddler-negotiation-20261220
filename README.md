@@ -1,8 +1,8 @@
 # My Turn to Read
 
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
-[![make.fun rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/rank.svg?repo=pamahorl99/makefun-toddler-negotiation-20261220)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/reward.svg?repo=pamahorl99/makefun-toddler-negotiation-20261220)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/pamahorl99/makefun-toddler-negotiation-20261220/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/pamahorl99/makefun-toddler-negotiation-20261220/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 
 An entry for the make.fun **Toddler's One-Line Negotiation** bounty:
 one funny line, at most 120 characters, that a toddler says while
